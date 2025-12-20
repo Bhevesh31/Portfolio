@@ -14,7 +14,7 @@ const Navbar = ({goToFnc, aboutRef, skillsRef, projectRef, contactRef, theme, se
 
   return (
     <div className=' h-auto w-full px-3.5 lg:px-7 py-2  bg-navbar text-text border-4 border-border mt-4 lg:mt-7 shadow-[6px_6px_0_var(--color-border)] flex items-center justify-between'>
-      <div className='cta-border px-1.5 py-1 text-lg md:px-2.75 md:py-2  lg:px-4.25 lg:py-3.25 lg:text-xl font-bold '>
+      <div onClick={()=>window.location.reload()} className='cta-border px-1.5 py-1 text-lg md:px-2.75 md:py-2  lg:px-4.25 lg:py-3.25 lg:text-xl font-bold '>
         <h1>BS</h1>
       </div>
       <div className='flex  items-center text-lg lg:text-xl gap-6 font-semibold'>
