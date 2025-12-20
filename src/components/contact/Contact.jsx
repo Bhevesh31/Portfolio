@@ -4,7 +4,7 @@ import 'remixicon/fonts/remixicon.css'
 
 const Contact = ({ref}) => {
   return (
-    <div ref={ref} className='w-full mt-15 text-text lg:pb-14 md:pt-4'>
+    <div ref={ref} className='w-full mt-15 text-text pb-4 lg:pb-14 md:pt-4'>
       <div className='text-[26px] lg:text-[32px] font-semibold w-fit px-3.25 py-1.5 lg:px-4 lg:py-2  border-3 border-border shadow-[6px_6px_0_var(--color-border)] bg-title '>
         <span>Get in touch</span>
       </div>
