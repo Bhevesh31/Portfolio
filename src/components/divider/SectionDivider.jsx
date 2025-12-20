@@ -3,7 +3,7 @@ import 'remixicon/fonts/remixicon.css'
 
 const SectionDivider = () => {
   return (
-    <div className="w-full flex justify-center items-center py-0 lg:py-10">
+    <div className="w-full flex justify-center items-center py-0 lg:py-7">
       <motion.div
         className="flex items-center gap-4 w-[90%] lg:w-[70%]"
         initial={{ opacity: 0 }}

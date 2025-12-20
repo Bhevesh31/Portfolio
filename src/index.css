@@ -29,7 +29,7 @@
 }
 
 :root{
-    --background:#fff;
+    --background:#F5F5F5;
     --border:#000;
     --outer-color:rgb(180, 180, 180);
     --text:#000;
@@ -40,9 +40,9 @@
 
 [data-theme="dark"]{
     --background:#1f1f1f;
-    --border:#dfdfdf;
+    --border:#c5f2fd;
     --outer-color:black;
-    --text:#fff;
+    --text:#f5f5f5;
     --title:#07bba9;
     --cta:#07bba9;
     --navbar:#302f2f;
