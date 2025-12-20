@@ -20,15 +20,15 @@ const Projects = ({ref}) => {
   }
 
   return (
-    <div ref={ref} className='w-full mt-14'>
-      <div className='text-[32px] text-text font-semibold w-fit px-4 py-2 border-3 border-border shadow-[6px_6px_0_var(--color-border)] bg-title'>
+    <div ref={ref} className='w-full mt-14 pb-3 md:pt-4'>
+      <div className='text-[26px] text-text lg:text-[32px] font-semibold w-fit px-3.25 py-1.5 lg:px-4 lg:py-2 border-3 border-border shadow-[6px_6px_0_var(--color-border)] bg-title'>
         <h1>PROJECTS</h1>
         </div>
-      <div className='grid grid-cols-[1fr_1fr_1fr] gap-x-12 gap-y-14 mt-10 px-4'>
+      <div className='grid grid-cols-[1fr] md:grid-cols-[1fr_1fr] lg:grid-cols-[1fr_1fr_1fr] gap-x-12 gap-y-10 md:gap-x-10 md:gap-y-10 lg:gap-x-12 lg:gap-y-14 mt-10 px-0 lg:px-4'>
         <ProjectCard title={"Personal Portfolio"} description = {"My own portfolio, where a put all the development"} image={pfImg} liveUrl={"#"} gitUrl={"#"} tech={["ri-reactjs-fill","ri-javascript-fill","ri-tailwind-css-fill","ri-remixicon-fill"]} />
-        <ProjectCard title={"Glimmer E-commerce"} description = {projecDescription.ecomDes} image={ecomImg} liveUrl={"#"} gitUrl={"#"} tech={["ri-reactjs-fill","ri-javascript-fill","ri-tailwind-css-fill","ri-firebase-fill"]} />
+        <ProjectCard title={"Glimmer E-commerce"} description = {projecDescription.ecomDes} image={ecomImg} liveUrl={"https://glimmer-e-commerce.vercel.app/"} gitUrl={"https://github.com/Bhevesh31/Glimmer-e-commerce"} tech={["ri-reactjs-fill","ri-javascript-fill","ri-tailwind-css-fill","ri-firebase-fill"]} />
         <ProjectCard title={"Github Profile Finder"} description = {projecDescription.gitDes} image={img1} liveUrl={"https://github-profile-finder-nu-gilt.vercel.app/"} gitUrl={"https://github.com/Bhevesh31/Github-profile-finder"} tech={["ri-reactjs-fill","ri-javascript-fill","ri-tailwind-css-fill","ri-github-fill"]} />
-        <ProjectCard title={"Weather app"} description = {projecDescription.weatherDes} image={weatherPng} liveUrl={"#"} gitUrl={"#"} tech={["ri-javascript-fill", "ri-css3-fill","ri-html5-fill", "ri-sun-foggy-fill"]} />
+        <ProjectCard title={"Weather app"} description = {projecDescription.weatherDes} image={weatherPng} liveUrl={"https://bhevesh31.github.io/Weather-app/"} gitUrl={"https://github.com/Bhevesh31/Weather-app"} tech={["ri-javascript-fill", "ri-css3-fill","ri-html5-fill", "ri-sun-foggy-fill"]} />
         <ProjectCard title={"Tic-Tac-Toe"} description = {projecDescription.ticDes} image={tttImg} liveUrl={"https://bhevesh31.github.io/Tic-Tac-Toe/"} gitUrl={"https://github.com/Bhevesh31/Tic-Tac-Toe"} tech={["ri-javascript-fill","ri-css3-fill","ri-html5-fill"]} />
         <ProjectCard title={"TO-DO app"} description = {projecDescription.todoDes} image={todoImage} liveUrl={" https://bhevesh31.github.io/To-Do-App/"} gitUrl={"https://github.com/Bhevesh31/To-Do-App"} tech={["ri-javascript-fill","ri-css3-fill","ri-html5-fill"]} />
       </div>

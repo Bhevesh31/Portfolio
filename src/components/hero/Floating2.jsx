@@ -4,9 +4,9 @@ import { motion } from 'motion/react'
 const Floating2 = () => {
   return (
     <motion.div
-        className="absolute bottom-6  -left-13
+        className="absolute bottom-6 hidden lg:flex  -left-13
                    w-20 h-20 text-5xl border-4 border-black bg-[#f2c94c] rounded-lg 
-                   flex items-center justify-center
+                    items-center justify-center
                    shadow-[6px_6px_0px_var(--color-border)] -rotate-12 z-10 "
         animate={{
           x: [0, -14, 0],

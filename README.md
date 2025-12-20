@@ -1,16 +1,66 @@
-# React + Vite
+# 🌐 Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and fully responsive **personal portfolio website** showcasing my skills, projects, and experience.  
+The portfolio includes smooth animations, a clean UI, and a **dark/light mode toggle** to enhance user experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Sections
 
-## React Compiler
+- 🏠 **Hero** – Introduction and quick overview  
+- 🙋‍♂️ **About** – Personal background and interests  
+- 🛠️ **Skills** – Technologies and tools I work with  
+- 📂 **Projects** – Highlighted projects with details and links  
+- 📬 **Contact** – Easy way to get in touch  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 📱 **Fully responsive design** (mobile, tablet, desktop)
+- 🌓 **Dark / Light mode toggle**
+- 🎞️ **Smooth animations using Framer Motion**
+- ⚡ Fast and interactive UI
+- 🎨 Clean and modern layout
+- 🔗 Clickable project links (GitHub / Live demo)
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|-----------|---------|
+| React | Component-based UI |
+| JavaScript (ES6+) | Application logic |
+| Tailwind CSS & CSS | Styling & responsiveness |
+| Framer Motion | Animations & transitions |
+
+---
+
+---
+
+
+## 🌐 Live Demo
+
+👉
+
+## 📸 Screenshots
+
+![Home Screenshot](./screenshots/hero.png)
+![About Screenshot](./screenshots/about.png)
+![Skills Section Screenshot](./screenshots/skills.png)
+![Project Section Screenshot](./screenshots/project.png)
+![Contact Section Screenshot](./screenshots/contact.png)
+
+
+---
+
+## 🚧 Future Improvements
+
+- 📈 More advanced animations
+- 🧩 Blog section
+- 📊 Performance optimizations
+
+---
+
+

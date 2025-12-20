@@ -64,6 +64,16 @@
         "id": 9, 
         "tagName": "VSCode", 
         "logo": "ri-code-box-fill"
+    },
+    {
+        "id":10,
+        "tagName":"Vercel",
+        "logo":"ri-vercel-fill"
+    },
+    {
+        "id":11,
+        "tagName":"Firebase",
+        "logo":"ri-firebase-fill"
     }
   ]
 ]
