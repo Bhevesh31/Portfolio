@@ -25,8 +25,8 @@ const Projects = ({ref}) => {
       <div className='text-[26px] text-text lg:text-[32px] font-semibold w-fit px-3.25 py-1.5 lg:px-4 lg:py-2 border-3 border-border shadow-[6px_6px_0_var(--color-border)] bg-title'>
         <h1>PROJECTS</h1>
         </div>
-      <div className='grid grid-cols-[1fr] md:grid-cols-[1fr_1fr] lg:grid-cols-[1fr_1fr_1fr] gap-x-12 gap-y-10 md:gap-x-10 md:gap-y-10 lg:gap-x-12 lg:gap-y-14 mt-10 px-0 lg:px-4'>
-        <ProjectCard title={"Personal Portfolio"} description = {projecDescription.portfolioDes} image={pfImg} liveUrl={"#"} gitUrl={"https://github.com/Bhevesh31/Bhevesh-Portfolio"} tech={["ri-reactjs-fill","ri-javascript-fill","ri-tailwind-css-fill","ri-remixicon-fill"]} />
+      <div className='grid grid-cols-[1fr] md:grid-cols-[1fr_1fr] lg:grid-cols-[1fr_1fr_1fr] gap-x-12 gap-y-10 md:gap-x-10 md:gap-y-10 lg:gap-x-12 lg:gap-y-14 mt-10 lg:mt-15 px-0 lg:px-4'>
+        <ProjectCard title={"Personal Portfolio"} description = {projecDescription.portfolioDes} image={pfImg} liveUrl={"https://bheveshsahu.vercel.app/"} gitUrl={"https://github.com/Bhevesh31/Bhevesh-Portfolio"} tech={["ri-reactjs-fill","ri-javascript-fill","ri-tailwind-css-fill","ri-remixicon-fill"]} />
         <ProjectCard title={"Glimmer E-commerce"} description = {projecDescription.ecomDes} image={ecomImg} liveUrl={"https://glimmer-e-commerce.vercel.app/"} gitUrl={"https://github.com/Bhevesh31/Glimmer-e-commerce"} tech={["ri-reactjs-fill","ri-javascript-fill","ri-tailwind-css-fill","ri-firebase-fill"]} />
         <ProjectCard title={"Github Profile Finder"} description = {projecDescription.gitDes} image={img1} liveUrl={"https://github-profile-finder-nu-gilt.vercel.app/"} gitUrl={"https://github.com/Bhevesh31/Github-profile-finder"} tech={["ri-reactjs-fill","ri-javascript-fill","ri-tailwind-css-fill","ri-github-fill"]} />
         <ProjectCard title={"Weather app"} description = {projecDescription.weatherDes} image={weatherPng} liveUrl={"https://bhevesh31.github.io/Weather-app/"} gitUrl={"https://github.com/Bhevesh31/Weather-app"} tech={["ri-javascript-fill", "ri-css3-fill","ri-html5-fill", "ri-sun-foggy-fill"]} />
